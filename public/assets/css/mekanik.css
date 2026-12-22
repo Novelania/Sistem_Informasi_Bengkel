@@ -1,0 +1,98 @@
+/* ==========================================================================
+   BengkelKu — Data Mekanik Module Stylesheet
+   Reuses dashboard.css, pelanggan.css, and kendaraan.css tokens
+   ========================================================================== */
+
+/* Availability Status Badges */
+.bk-avail-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  padding: 0.28rem 0.68rem;
+  border-radius: 999px;
+  font-size: 0.74rem;
+  font-weight: 600;
+  white-space: nowrap;
+  line-height: 1.2;
+}
+
+.bk-avail-badge .dot {
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  flex-shrink: 0;
+}
+
+.bk-avail-tersedia {
+  background: var(--bk-green-bg);
+  color: var(--bk-green-text);
+}
+
+.bk-avail-tersedia .dot {
+  background: var(--bk-green-dot);
+}
+
+.bk-avail-bekerja {
+  background: var(--bk-progress-bg);
+  color: var(--bk-progress-text);
+}
+
+.bk-avail-bekerja .dot {
+  background: var(--bk-progress-dot);
+  animation: bkPulse 1.8s infinite;
+}
+
+.bk-avail-nonaktif {
+  background: #f1f5f9;
+  color: #475569;
+}
+
+.bk-avail-nonaktif .dot {
+  background: #94a3b8;
+}
+
+/* Specialty Pill (Motor / Mobil / Keduanya) */
+.bk-skill-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+  padding: 0.26rem 0.62rem;
+  border-radius: 999px;
+  font-size: 0.73rem;
+  font-weight: 600;
+  white-space: nowrap;
+}
+
+.bk-skill-badge.is-motor {
+  background: #ecfdf5;
+  color: #065f46;
+  border: 1px solid #a7f3d0;
+}
+
+.bk-skill-badge.is-mobil {
+  background: var(--bk-blue-50);
+  color: var(--bk-navy-800);
+  border: 1px solid #bfdbfe;
+}
+
+.bk-skill-badge.is-both {
+  background: #f5f3ff;
+  color: #5b21b6;
+  border: 1px solid #ddd6fe;
+}
+
+/* Service Counter Pill */
+.bk-service-count-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+  padding: 0.25rem 0.65rem;
+  border-radius: 999px;
+  background: #f8fafc;
+  border: 1px solid var(--bk-border);
+  color: var(--bk-navy-900);
+  font-size: 0.76rem;
+  font-weight: 600;
+  font-variant-numeric: tabular-nums;
+  white-space: nowrap;
+}

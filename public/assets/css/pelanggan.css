@@ -1,0 +1,345 @@
+/* ==========================================================================
+   BengkelKu — Data Pelanggan Module Stylesheet
+   Extends dashboard.css design tokens (Navy, Blue, Light Gray, Inter)
+   ========================================================================== */
+
+/* Inline Page Breadcrumb (Dashboard / Pelanggan) */
+.bk-breadcrumb-nav {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
+  font-size: 0.78rem;
+  font-weight: 500;
+  color: var(--bk-text-muted);
+  margin-bottom: 0.35rem;
+}
+
+.bk-breadcrumb-nav a {
+  color: var(--bk-blue-600);
+  transition: color var(--bk-transition);
+}
+
+.bk-breadcrumb-nav a:hover {
+  color: var(--bk-navy-900);
+  text-decoration: underline;
+}
+
+.bk-breadcrumb-sep {
+  color: #cbd5e1;
+  font-size: 0.7rem;
+}
+
+.bk-breadcrumb-current {
+  color: var(--bk-text-secondary);
+  font-weight: 600;
+}
+
+/* Customer Row Avatar & Name Cell */
+.bk-customer-cell {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  min-width: 195px;
+}
+
+.bk-customer-avatar {
+  width: 38px;
+  height: 38px;
+  border-radius: 10px;
+  background: linear-gradient(135deg, #eff6ff 0%, #dbeafe 100%);
+  color: var(--bk-navy-800);
+  font-size: 0.76rem;
+  font-weight: 700;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  border: 1px solid #bfdbfe;
+}
+
+.bk-customer-avatar.tone-navy {
+  background: linear-gradient(135deg, #e8edf5 0%, #d5dfed 100%);
+  color: var(--bk-navy-900);
+  border-color: #cbd5e1;
+}
+
+.bk-customer-avatar.tone-emerald {
+  background: linear-gradient(135deg, #ecfdf5 0%, #d1fae5 100%);
+  color: #065f46;
+  border-color: #a7f3d0;
+}
+
+.bk-customer-avatar.tone-amber {
+  background: linear-gradient(135deg, #fffbeb 0%, #fef3c7 100%);
+  color: #92400e;
+  border-color: #fde68a;
+}
+
+.bk-customer-code {
+  font-size: 0.72rem;
+  color: var(--bk-text-muted);
+  font-variant-numeric: tabular-nums;
+}
+
+.bk-phone-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  color: var(--bk-text-secondary);
+  font-weight: 500;
+  white-space: nowrap;
+  font-variant-numeric: tabular-nums;
+}
+
+.bk-phone-link:hover {
+  color: var(--bk-blue-600);
+}
+
+.bk-address-text {
+  max-width: 260px;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  color: var(--bk-text-secondary);
+}
+
+/* Vehicle Count Badge */
+.bk-vehicle-count-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+  padding: 0.28rem 0.68rem;
+  border-radius: 999px;
+  font-size: 0.75rem;
+  font-weight: 600;
+  background: var(--bk-blue-50);
+  color: var(--bk-navy-800);
+  border: 1px solid #dbeafe;
+  white-space: nowrap;
+  font-variant-numeric: tabular-nums;
+}
+
+.bk-vehicle-count-badge.is-empty {
+  background: #f1f5f9;
+  color: var(--bk-text-muted);
+  border-color: #e2e8f0;
+}
+
+/* Row Action Buttons (Detail, Edit, Hapus) */
+.bk-action-group {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+}
+
+.bk-action-btn.is-detail:hover {
+  background: var(--bk-blue-50);
+  border-color: #bfdbfe;
+  color: var(--bk-blue-600);
+}
+
+.bk-action-btn.is-edit:hover {
+  background: #fffbeb;
+  border-color: #fcd34d;
+  color: #b45309;
+}
+
+.bk-action-btn.is-delete:hover {
+  background: #fef2f2;
+  border-color: #fca5a5;
+  color: #dc2626;
+}
+
+/* Page Size Select */
+.bk-page-size-select {
+  width: auto;
+  min-width: 82px;
+  padding: 0.42rem 1.85rem 0.42rem 0.7rem;
+  border: 1px solid var(--bk-border);
+  border-radius: 9px;
+  font-size: 0.8rem;
+  font-weight: 500;
+  color: var(--bk-text-secondary);
+  background-color: #f8fafc;
+  cursor: pointer;
+}
+
+.bk-page-size-select:focus {
+  border-color: var(--bk-blue-500);
+  box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.12);
+  background-color: #ffffff;
+}
+
+/* Pagination */
+.bk-pagination {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.3rem;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.bk-page-btn {
+  min-width: 34px;
+  height: 34px;
+  padding: 0 0.55rem;
+  border-radius: 8px;
+  border: 1px solid var(--bk-border);
+  background: var(--bk-surface);
+  color: var(--bk-text-secondary);
+  font-size: 0.8rem;
+  font-weight: 600;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  transition: all var(--bk-transition);
+}
+
+.bk-page-btn:hover:not(:disabled):not(.active) {
+  background: var(--bk-blue-50);
+  border-color: #bfdbfe;
+  color: var(--bk-blue-600);
+}
+
+.bk-page-btn.active {
+  background: linear-gradient(135deg, var(--bk-navy-900) 0%, var(--bk-blue-600) 100%);
+  border-color: transparent;
+  color: #ffffff;
+  box-shadow: 0 4px 10px rgba(37, 99, 235, 0.25);
+}
+
+.bk-page-btn:disabled {
+  opacity: 0.45;
+  cursor: not-allowed;
+}
+
+.bk-page-ellipsis {
+  padding: 0 0.25rem;
+  color: var(--bk-text-light);
+  font-size: 0.82rem;
+}
+
+/* Form Polish inside Modals */
+.bk-form-label {
+  font-size: 0.8rem;
+  font-weight: 600;
+  color: var(--bk-navy-800);
+  margin-bottom: 0.35rem;
+}
+
+.bk-form-control {
+  border: 1px solid var(--bk-border);
+  border-radius: 10px;
+  font-size: 0.86rem;
+  padding: 0.55rem 0.85rem;
+  color: var(--bk-text-primary);
+  background-color: #f8fafc;
+  transition: border-color var(--bk-transition), background var(--bk-transition),
+    box-shadow var(--bk-transition);
+}
+
+.bk-form-control:focus {
+  background-color: #ffffff;
+  border-color: var(--bk-blue-500);
+  box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.14);
+}
+
+.bk-btn-danger {
+  background: #dc2626;
+  border: 0;
+  color: #ffffff;
+  font-size: 0.83rem;
+  font-weight: 600;
+  padding: 0.52rem 1rem;
+  border-radius: 10px;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
+  transition: background var(--bk-transition);
+}
+
+.bk-btn-danger:hover {
+  background: #b91c1c;
+  color: #ffffff;
+}
+
+/* Customer Detail Modal Header & Vehicle List */
+.bk-detail-hero {
+  display: flex;
+  align-items: center;
+  gap: 0.9rem;
+  padding: 1rem;
+  border-radius: 12px;
+  background: linear-gradient(135deg, #f8fafc 0%, #eff6ff 100%);
+  border: 1px solid #dbeafe;
+  margin-bottom: 1.15rem;
+}
+
+.bk-detail-hero .bk-customer-avatar {
+  width: 50px;
+  height: 50px;
+  font-size: 1rem;
+  border-radius: 13px;
+}
+
+.bk-vehicle-list {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+  margin-top: 0.4rem;
+}
+
+.bk-vehicle-item {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.75rem;
+  padding: 0.6rem 0.8rem;
+  border-radius: 10px;
+  background: #f8fafc;
+  border: 1px solid var(--bk-border-subtle);
+  font-size: 0.82rem;
+}
+
+/* Delete Confirmation Icon */
+.bk-delete-icon-wrap {
+  width: 54px;
+  height: 54px;
+  border-radius: 14px;
+  background: #fee2e2;
+  color: #dc2626;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.5rem;
+  margin-bottom: 0.75rem;
+}
+
+/* Toast Notification */
+.bk-toast-container {
+  position: fixed;
+  right: 1.25rem;
+  bottom: 1.25rem;
+  z-index: 1090;
+}
+
+.bk-toast {
+  border: 1px solid var(--bk-border);
+  border-radius: 12px;
+  box-shadow: var(--bk-shadow-lg);
+  background: #ffffff;
+  color: var(--bk-text-primary);
+  font-size: 0.83rem;
+}
+
+@media (max-width: 767.98px) {
+  .bk-address-text {
+    max-width: 170px;
+  }
+
+  .bk-page-size-select {
+    width: 100%;
+  }
+}

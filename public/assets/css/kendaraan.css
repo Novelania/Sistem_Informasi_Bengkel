@@ -1,0 +1,142 @@
+/* ==========================================================================
+   BengkelKu — Data Kendaraan Module Stylesheet
+   Reuses dashboard.css & pelanggan.css tokens (Navy, Blue, Light Gray, Inter)
+   ========================================================================== */
+
+/* Prominent License Plate Pill */
+.bk-plate-pill {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0.28rem 0.65rem;
+  border-radius: 7px;
+  background: #f8fafc;
+  border: 1.5px solid #cbd5e1;
+  color: var(--bk-navy-900);
+  font-size: 0.78rem;
+  font-weight: 700;
+  letter-spacing: 0.05em;
+  white-space: nowrap;
+  font-variant-numeric: tabular-nums;
+  box-shadow: inset 0 -1px 0 rgba(15, 23, 42, 0.06);
+}
+
+/* Vehicle Type Badges (Motor / Mobil) */
+.bk-type-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+  padding: 0.28rem 0.65rem;
+  border-radius: 999px;
+  font-size: 0.74rem;
+  font-weight: 600;
+  white-space: nowrap;
+}
+
+.bk-type-badge.is-motor {
+  background: #ecfdf5;
+  color: #065f46;
+  border: 1px solid #a7f3d0;
+}
+
+.bk-type-badge.is-mobil {
+  background: var(--bk-blue-50);
+  color: var(--bk-navy-800);
+  border: 1px solid #bfdbfe;
+}
+
+/* Subtle Active Service Dot beside Vehicle Plate */
+.bk-service-indicator {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.3rem;
+  font-size: 0.69rem;
+  font-weight: 600;
+  color: #1e40af;
+  margin-top: 0.22rem;
+}
+
+.bk-service-indicator .dot {
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background: #2563eb;
+  animation: bkPulse 1.8s infinite;
+}
+
+/* Brand & Year Cells */
+.bk-brand-cell {
+  font-weight: 600;
+  color: var(--bk-text-primary);
+}
+
+.bk-year-badge {
+  display: inline-block;
+  padding: 0.18rem 0.5rem;
+  border-radius: 6px;
+  background: #f1f5f9;
+  color: var(--bk-text-secondary);
+  font-size: 0.76rem;
+  font-weight: 600;
+  font-variant-numeric: tabular-nums;
+}
+
+/* Detail Modal Vehicle Hero */
+.bk-vehicle-hero {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.85rem;
+  padding: 1rem;
+  border-radius: 12px;
+  background: linear-gradient(135deg, #f8fafc 0%, #eff6ff 100%);
+  border: 1px solid #dbeafe;
+  margin-bottom: 1.15rem;
+}
+
+.bk-vehicle-hero-icon {
+  width: 48px;
+  height: 48px;
+  border-radius: 12px;
+  background: linear-gradient(135deg, var(--bk-navy-900) 0%, var(--bk-blue-600) 100%);
+  color: #ffffff;
+  font-size: 1.35rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+/* Filter Pill Adjustments on Small Screens */
+.bk-vehicle-filter-group {
+  display: inline-flex;
+  align-items: center;
+  background: #f1f5f9;
+  padding: 3px;
+  border-radius: 9px;
+  gap: 2px;
+}
+
+.bk-vehicle-filter-btn {
+  border: 0;
+  background: transparent;
+  color: var(--bk-text-secondary);
+  font-size: 0.76rem;
+  font-weight: 600;
+  padding: 0.36rem 0.72rem;
+  border-radius: 7px;
+  cursor: pointer;
+  white-space: nowrap;
+  transition: all var(--bk-transition);
+}
+
+.bk-vehicle-filter-btn:hover {
+  color: var(--bk-navy-900);
+}
+
+.bk-vehicle-filter-btn.active {
+  background: var(--bk-surface);
+  color: var(--bk-blue-600);
+  box-shadow: 0 1px 3px rgba(15, 23, 42, 0.08);
+}
